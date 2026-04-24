@@ -1,0 +1,25 @@
+name: Economy
+version: '1.0-SNAPSHOT'
+main: work.mxwilbur.economy.Economy
+api-version: '1.20'
+commands:
+  NPC:
+    description: Spawn an NPC.
+    usage: /NPC <spawn [Name of NPC]/delete [Spawned ID]/list>
+    permission: MXEconomy.NPC
+    aliases: [npc]
+  Trade:
+    description: Request or manage player trades.
+    usage: /Trade <player|accept <player>|deny <player>|cancel|requests>
+#    permission: MXEconomy.Trade
+    aliases: [trade]
+  balance:
+    description: Check or modify player balances.
+    usage: /balance <check|add|remove|set> [player] [amount]
+    permission: MXEconomy.Balance
+    aliases: [bal]
+libraries:
+  - com.zaxxer:HikariCP:6.0.0
+  - com.mysql:mysql-connector-j:9.1.0
+  - redis.clients:jedis:5.2.0
+  - commons-codec:commons-codec:1.9

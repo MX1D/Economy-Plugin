@@ -1,0 +1,201 @@
+database:
+  host: "localhost"
+  port: 3306
+  username: "root"
+  password: ""
+  name: ""
+redis:
+  host: "localhost"
+  port: 6379
+  username: ""
+  password: ""
+scoreboard:
+  server_name: "Economy Server"
+  server_ip: "play.example.net"
+other_npcs:
+  auction_house:
+    name: "Auctioneer"
+    skin:
+      texture: "ewogICJ0aW1lc3RhbXAiIDogMTY5NTM1ODc0MDc2MywKICAicHJvZmlsZUlkIiA6ICI1NzgzZWMxNDgxMDI0ZDJmOTk4N2JhNGZhNWNlMmFmOCIsCiAgInByb2ZpbGVOYW1lIiA6ICJCbHVlUGhlbml4NDMiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzhhNzU3YjE4ZDkxMjE4MjBiNzc5MzdjMmJkMmRhYjc4NjUyOTQxODgxY2Y3MTE1Y2Y5ZjhjOTY2ODdmOGUwNCIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+      signature: "QR2fz3NUzRwXTJvnJwrGu93tVkOPNYaJvuK1jUnXeHQ1/ck5zYnKBl4SunZeBLpIjhrgbIsLenhont1aYKmXVj0+sbuESB3POCCf2K13aSjrD4jWohkIxmRXkSljvTQA06GMDhKyuX3xSatJ7nU7pdDu3NXtljWxtyzqbgtu3ZbYmYBf90GIG9VObMmZJnUeLqPb1nIZW0Z7x0tbGC6JmNLM4Ey1q7LGyJALUh14ssvObktETzDVEDFr+ojdrxVOWGulA2REgcRSKl4Kxwpq9mKga5ERg/VQ84L84m5PAwXsRGYUnJi04LkMR2ZZdZ9zR2UMbdsrI79oCrLQ7+bLUIxnpEciKblnein5tc1B3+PI0B7Th8WFdU8oShoXc2wHTQ8TepQbreJ1dmqIr/faYHaU1U4e8hbzXT2id08w+CV3qMYni4AeUbZcNX0/Kby6vWb4il6v4fyIGlG883a27EUBI0FENZG13aJ5bcJ/n40xQpTsKNwJvLnimNSTh17Amd7n1YvwROt0MsGsIBrJFclVpfbWER+Ly152KNhtQqLBVCiZxcLshzvY9xtQdr9pimON+Zks4sVmOoFgo59SfEMSASRaeqHlj2c5tlpY8CYYNDSTgPSdA/8jaui+/dMLbsB1HwOBErv3PIviHcPeHliW/j5taB6X6vOG8mQpEAQ="
+stores:
+  miner:
+    skin:
+      texture: "ewogICJ0aW1lc3RhbXAiIDogMTc0NTQxOTg0ODMwNiwKICAicHJvZmlsZUlkIiA6ICI0ZTk0ZjQ1Yzc1OWM0MjkzYWYxNmZkZjIxOTIzN2E1ZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJNaW5lciIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9iYTRiNTFiZjg1M2JlZjdlODhjMGQxODhhOGNhMWE2ZGUwZmFhMjIyZjdhYmI1MmU3YjhjYWY3YmNmNzBhZTYyIgogICAgfSwKICAgICJDQVBFIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS9mOWE3NjUzNzY0Nzk4OWY5YTBiNmQwMDFlMzIwZGFjNTkxYzM1OWU5ZTYxYTMxZjRjZTExYzg4ZjIwN2YwYWQ0IgogICAgfQogIH0KfQ=="
+      signature: "c6AVscEKv6euIA0zRK3XjnaBX+ArV5sBDndi5CW4VzvGK4tIm7MMZPx4hFdBWLaA/2Bojp70CEZvc24coKFDV23C6Rt8pVRIoS/9q7yROGwSQkqT6n55csMW/jHDXBGfOslCK4n+6p9+HHK2sBitWWEDpJSikNemIziI2MNnyDikyq41zd5alKhNx8tUzr+rbbSyxGI17ngTHcl2lhnZH9va1+78T7gBCK1QOWLZuuULZw7MoLmdORkwKNmhRxYBowj20/lfI20nRBUwQDs0zvzggdspp+DrylGOn7MkpRf/4GxpqqPup2QyPYb4AkvvwYNircdunHt/sbk4H+pT/fE2UK+rpmUooY5zI0RxMrUYHdmyucChEk11tDp6JWs6zb7v+pUqgzJJue5+TzMMd2M/UKXFbpIhr8QOSfLovZRFbWlPq5e67a70nT39oDH7tKg8eNAhCdhK10cg3lSnMPUjKMnwwxvAeC1DnkBS+ljEgn3TKGCVWJr5hroLMgel1twbdOdgIYcHtW6cMp3lUxsJikEqEc1+FfePWii6PMLe0NXFbf24CobaE2Uavibx1b7KSTbXaXK99HQbrvDCRtxG9JEuk8lM7WLQ8FfdYQgsEo+BHAjgTVKqsz/nIXX8KUx2lFI3/I5zMyWU0dH6W+kpFtYkpwvNzD5uQ5Hzfyw="
+    items:
+        - material: "DIAMOND"
+          price: 132.0
+          display_name: "&bDiamond"
+          lore:
+            - "&7Price: &a$132.0"
+        - material: "GOLD_INGOT"
+          price: 64.0
+          display_name: "&6Gold Ingot"
+          lore:
+            - "&7Price: &a$64.0"
+        - material: "IRON_INGOT"
+          price: 41.0
+          display_name: "&fIron Ingot"
+          lore:
+            - "&7Price: &a$41.0"
+        - material: "COAL"
+          price: 18.0
+          display_name: "&8Coal"
+          lore:
+            - "&7Price: &a$18.0"
+        - material: "EMERALD"
+          price: 118.0
+          display_name: "&aEmerald"
+          lore:
+            - "&7Price: &a$118.0"
+        - material: "REDSTONE"
+          price: 22.0
+          display_name: "&cRedstone"
+          lore:
+            - "&7Price: &a$22.0"
+        - material: "LAPIS_LAZULI"
+          price: 27.0
+          display_name: "&9Lapis Lazuli"
+          lore:
+            - "&7Price: &a$27.0"
+        - material: "COPPER_INGOT"
+          price: 36.0
+          display_name: "&6Copper Ingot"
+          lore:
+            - "&7Price: &a$36.0"
+        - material: "NETHERITE_SCRAP"
+          price: 330.0
+          display_name: "&8Netherite Scrap"
+          lore:
+            - "&7Price: &a$330.0"
+        - material: "QUARTZ"
+          price: 29.0
+          display_name: "&fQuartz"
+          lore:
+            - "&7Price: &a$29.0"
+        - material: "OBSIDIAN"
+          price: 85.0
+          display_name: "&5Obsidian"
+          lore:
+            - "&7Price: &a$85.0"
+        - material: "COBBLESTONE"
+          price: 8.0
+          display_name: "&7Cobblestone"
+          lore:
+            - "&7Price: &a$8.0"
+        - material: "OAK_LOG"
+          price: 16.0
+          display_name: "&6Oak Log"
+          lore:
+            - "&7Price: &a$16.0"
+        - material: "SPRUCE_LOG"
+          price: 17.0
+          display_name: "&6Spruce Log"
+          lore:
+            - "&7Price: &a$17.0"
+        - material: "BIRCH_LOG"
+          price: 15.0
+          display_name: "&eBirch Log"
+          lore:
+            - "&7Price: &a$15.0"
+        - material: "WHEAT"
+          price: 12.0
+          display_name: "&eWheat"
+          lore:
+            - "&7Price: &a$12.0"
+        - material: "CARROT"
+          price: 11.0
+          display_name: "&6Carrot"
+          lore:
+            - "&7Price: &a$11.0"
+        - material: "POTATO"
+          price: 10.0
+          display_name: "&6Potato"
+          lore:
+            - "&7Price: &a$10.0"
+        - material: "BREAD"
+          price: 14.0
+          display_name: "&eBread"
+          lore:
+            - "&7Price: &a$14.0"
+        - material: "APPLE"
+          price: 13.0
+          display_name: "&cApple"
+          lore:
+            - "&7Price: &a$13.0"
+        - material: "COOKED_BEEF"
+          price: 24.0
+          display_name: "&6Cooked Beef"
+          lore:
+            - "&7Price: &a$24.0"
+        - material: "COOKED_PORKCHOP"
+          price: 23.0
+          display_name: "&6Cooked Porkchop"
+          lore:
+            - "&7Price: &a$23.0"
+        - material: "COOKED_CHICKEN"
+          price: 21.0
+          display_name: "&6Cooked Chicken"
+          lore:
+            - "&7Price: &a$21.0"
+        - material: "LEATHER"
+          price: 19.0
+          display_name: "&6Leather"
+          lore:
+            - "&7Price: &a$19.0"
+        - material: "STRING"
+          price: 9.0
+          display_name: "&fString"
+          lore:
+            - "&7Price: &a$9.0"
+        - material: "BONE"
+          price: 9.5
+          display_name: "&fBone"
+          lore:
+            - "&7Price: &a$9.5"
+        - material: "GUNPOWDER"
+          price: 26.0
+          display_name: "&7Gunpowder"
+          lore:
+            - "&7Price: &a$26.0"
+        - material: "ENDER_PEARL"
+          price: 48.0
+          display_name: "&5Ender Pearl"
+          lore:
+            - "&7Price: &a$48.0"
+        - material: "BLAZE_ROD"
+          price: 55.0
+          display_name: "&6Blaze Rod"
+          lore:
+            - "&7Price: &a$55.0"
+        - material: "GHAST_TEAR"
+          price: 72.0
+          display_name: "&fGhast Tear"
+          lore:
+            - "&7Price: &a$72.0"
+        - material: "SLIME_BALL"
+          price: 28.0
+          display_name: "&aSlime Ball"
+          lore:
+            - "&7Price: &a$28.0"
+        - material: "HONEY_BOTTLE"
+          price: 25.0
+          display_name: "&6Honey Bottle"
+          lore:
+            - "&7Price: &a$25.0"
+        - material: "SHULKER_SHELL"
+          price: 140.0
+          display_name: "&dShulker Shell"
+          lore:
+            - "&7Price: &a$140.0"
+        - material: "PRISMARINE_SHARD"
+          price: 31.0
+          display_name: "&bPrismarine Shard"
+          lore:
+            - "&7Price: &a$31.0"
+        - material: "AMETHYST_SHARD"
+          price: 34.0
+          display_name: "&dAmethyst Shard"
+          lore:
+            - "&7Price: &a$34.0"
